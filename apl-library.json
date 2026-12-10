@@ -3,7 +3,7 @@
  "package": "dockerpty",
  "version": "1.0.0",
  "title": "مكتبة dockerpty للغة APL",
- "description": "مكتبة dockerpty للغة APL. كلمات عربية للغة APL تلف حزمة dockerpty.",
+ "description": "التحكم في طرفية حاويات Docker بأسماء عربية: معالجة تغيّر حجم النافذة.",
  "entry": "dockerpty_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
